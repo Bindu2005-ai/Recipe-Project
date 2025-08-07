@@ -1,0 +1,35 @@
+*{
+  margin: 0%;
+  padding: 0%;
+}
+#navbar{
+  font-size: 30px;
+  color:white; 
+}
+
+#navlinks{
+  display: flex;
+  gap: 205px;
+  
+  font-size: 20px;
+  padding-left: 20px;
+  align-items: center;
+  background-color:rgb(246, 199, 44);
+  list-style: none;
+  color:black;
+  font-weight: bold;
+}
+
+button:hover{
+  color: rgb(255, 254, 253); 
+  
+}
+
+ul button{
+  font-size: 10px;
+  color: rgb(183, 247, 183);
+  font-weight: bold;
+  
+
+
+}
